@@ -35,3 +35,26 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 	.shots { grid-template-columns: 1fr; }
 	header.top h1 { font-size: 24px; }
 }
+
+header.top { flex-wrap: wrap; }
+header.top > div { flex: 1 1 160px; }
+.privacy-link, .policy-languages a {
+	display: inline-flex;
+	min-height: 44px;
+	align-items: center;
+	padding: 6px 12px;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	background: var(--panel);
+	text-decoration: none;
+	font-weight: 650;
+}
+.privacy-link { margin-inline-start: auto; }
+.policy-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.policy-languages { display: flex; flex-wrap: wrap; gap: 8px; }
+.policy-languages a[aria-current="page"] { color: var(--bg); background: var(--gold); border-color: var(--gold); }
+.privacy-link:hover, .policy-languages a:hover { border-color: var(--gold); }
+.privacy-link:focus-visible, .policy-languages a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 420px) {
+	.privacy-link { margin-inline-start: 0; }
+}
